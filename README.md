@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Moule Kisan 👋
 
-<!--
-**Moulekisan45/MouleKisan45** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
+🎓 Computer Science Student  
+💻 Passionate about programming and problem-solving  
+🌱 Currently focusing on **Data Structures & Algorithms**
 
-Here are some ideas to get you started:
+## Skills
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Languages**  
+C | C++ | Java | Python | JavaScript
+
+**Tools & Frameworks**  
+VS Code | Code Blocks | Python IDE | Arduino | Git
+
+## Current Focus
+📚 Mastering Data Structures & Algorithms  
+🔨 Building projects and solving problems
+
+## Connect
+📫 Feel free to reach out for collaborations or discussions!
+
+---
+⭐️ From [MouleKisan45](https://github.com/MouleKisan45)
